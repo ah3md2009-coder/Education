@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a43">
+  <title>منصة الأستاذ مصباح أبو درويش</title>
+  <meta name="description" content="منصة تعليمية لمادة الدراسات الاجتماعية والتاريخ والجغرافيا">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="الصفحة الرئيسية">
+      <span class="brand-mark">م</span>
+      <span><strong>منصة الأستاذ مصباح</strong><small>أبو درويش • طريقك للتفوق</small></span>
+    </a>
+    <nav class="nav">
+      <a href="#home">الرئيسية</a>
+      <a href="#stages">المراحل الدراسية</a>
+      <a href="#features">مميزات المنصة</a>
+      <a href="#about">عن المنصة</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn-outline" data-open="login">تسجيل الدخول</button>
+      <button class="btn btn-primary" data-open="register">إنشاء حساب</button>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow"><span class="live-dot"></span> منصة تعليمية متكاملة</span>
+        <h1>افهم دروسك،<br><em>وحقق هدفك.</em></h1>
+        <p>رحلتك في الدراسات الاجتماعية والتاريخ والجغرافيا تبدأ من هنا. شرح منظم، تدريبات مستمرة، ومتابعة تساعدك تتقدم خطوة بخطوة.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary btn-large" data-open="register">ابدأ رحلتك الآن <span>←</span></button>
+          <a class="btn btn-glass btn-large" href="#stages">استكشف الصفوف</a>
+        </div>
+        <div class="hero-note"><span>✓</span> محتوى مرتب حسب مرحلتك وصفك الدراسي</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="book-card">
+          <div class="book-icon">📚</div>
+          <span class="book-label">رحلة المعرفة</span>
+          <strong>من أولى إعدادي<br>حتى تالتة ثانوي</strong>
+          <div class="book-line"></div>
+          <div class="book-footer"><span>تعلم • تدرب • تفوق</span><b>2026</b></div>
+        </div>
+        <div class="floating-tag tag-top">🎯 هدفك أقرب</div>
+        <div class="floating-tag tag-bottom">✦ خطوة كل يوم</div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong>6</strong><span>صفوف دراسية</span></div>
+      <div><strong>2</strong><span>مرحلتان تعليميتان</span></div>
+      <div><strong>∞</strong><span>فرص للتعلم والتطور</span></div>
+    </section>
+
+    <section class="section stages-section" id="stages">
+      <div class="section-heading">
+        <span class="section-kicker">اختار مسارك</span>
+        <h2>ابدأ من <em>صفك الدراسي</em></h2>
+        <p>كل طالب له مساحة خاصة ومحتوى منظم يناسب مرحلته الدراسية.</p>
+      </div>
+      <div class="stage-group">
+        <div class="group-title"><span class="group-icon">🏫</span><div><h3>المرحلة الإعدادية</h3><p>الدراسات الاجتماعية</p></div></div>
+        <div class="grade-grid">
+          <button class="grade-card" data-grade="الصف الأول الإعدادي"><span class="grade-number">01</span><span class="grade-emoji">🗺️</span><strong>الأول الإعدادي</strong><small>الدراسات الاجتماعية</small><span class="card-arrow">←</span></button>
+          <button class="grade-card" data-grade="الصف الثاني الإعدادي"><span class="grade-number">02</span><span class="grade-emoji">🌍</span><strong>الثاني الإعدادي</strong><small>الدراسات الاجتماعية</small><span class="card-arrow">←</span></button>
+          <button class="grade-card" data-grade="الصف الثالث الإعدادي"><span class="grade-number">03</span><span class="grade-emoji">🏛️</span><strong>الثالث الإعدادي</strong><small>الدراسات الاجتماعية</small><span class="card-arrow">←</span></button>
+        </div>
+      </div>
+      <div class="stage-group secondary">
+        <div class="group-title"><span class="group-icon">🎓</span><div><h3>المرحلة الثانوية</h3><p>التاريخ والجغرافيا حسب الصف والمنهج</p></div></div>
+        <div class="grade-grid">
+          <button class="grade-card" data-grade="الصف الأول الثانوي"><span class="grade-number">01</span><span class="grade-emoji">📜</span><strong>الأول الثانوي</strong><small>المواد المقررة للصف</small><span class="card-arrow">←</span></button>
+          <button class="grade-card" data-grade="الصف الثاني الثانوي"><span class="grade-number">02</span><span class="grade-emoji">🧭</span><strong>الثاني الثانوي</strong><small>المواد المقررة للصف</small><span class="card-arrow">←</span></button>
+          <button class="grade-card" data-grade="الصف الثالث الثانوي"><span class="grade-number">03</span><span class="grade-emoji">🏆</span><strong>الثالث الثانوي</strong><small>المواد المقررة للصف</small><span class="card-arrow">←</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="features section" id="features">
+      <div class="section-heading">
+        <span class="section-kicker">كل اللي تحتاجه في مكان واحد</span>
+        <h2>تعلم بطريقة <em>أذكى وأسهل</em></h2>
+        <p>أدوات تعليمية تساعدك تتابع مذاكرتك وتراجع باستمرار.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card"><span>🎥</span><h3>شرح الدروس</h3><p>فيديوهات ودروس مرتبة حسب الصف والوحدة.</p></article>
+        <article class="feature-card"><span>📄</span><h3>مذكرات وملخصات</h3><p>ملفات تعليمية تساعدك في المراجعة.</p></article>
+        <article class="feature-card"><span>📝</span><h3>اختبارات وواجبات</h3><p>تدرب على الأسئلة وتابع مستواك.</p></article>
+        <article class="feature-card"><span>📣</span><h3>إعلانات وتنبيهات</h3><p>تابع مواعيد الحصص وكل جديد على المنصة.</p></article>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-symbol">م</div>
+      <div><span class="section-kicker">أهلاً بيك في منصتنا</span><h2>مع الأستاذ <em>مصباح أبو درويش</em></h2><p>منصة تعليمية هدفها تنظيم المحتوى وتسهيل وصول كل طالب للدروس والمواد الخاصة بصفه الدراسي.</p></div>
+      <button class="btn btn-primary" data-open="register">سجل حسابك الآن</button>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">م</span><span><strong>منصة الأستاذ مصباح</strong><small>أبو درويش</small></span></a><p>© 2026 منصة الأستاذ مصباح أبو درويش — جميع الحقوق محفوظة</p></footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="إغلاق">×</button>
+      <div class="modal-logo">م</div>
+      <span class="section-kicker">منصة الأستاذ مصباح أبو درويش</span>
+      <h2 id="modalTitle">إنشاء حساب طالب</h2>
+      <p class="modal-subtitle" id="modalSubtitle">سجل بياناتك، وسيظهر حسابك للأستاذ للمراجعة والموافقة.</p>
+      <form id="accountForm">
+        <div id="registerFields">
+          <label>الاسم بالكامل<input name="name" type="text" placeholder="اكتب اسمك بالكامل" autocomplete="name" required></label>
+          <label>المرحلة الدراسية<select name="stage" id="stageSelect" required><option value="">اختر المرحلة</option><option value="إعدادي">المرحلة الإعدادية</option><option value="ثانوي">المرحلة الثانوية</option></select></label>
+          <label>الصف الدراسي<select name="grade" id="gradeSelect" required disabled><option value="">اختر المرحلة أولاً</option></select></label>
+        </div>
+        <label>رقم الموبايل<input name="phone" type="tel" inputmode="numeric" placeholder="01xxxxxxxxx" pattern="01[0-9]{9}" maxlength="11" required></label>
+        <label>كلمة المرور<input name="password" type="password" placeholder="اكتب كلمة مرور قوية" minlength="8" required></label>
+        <button class="btn btn-primary submit-btn" type="submit" id="submitButton">إرسال طلب إنشاء الحساب</button>
+      </form>
+      <p class="form-switch" id="formSwitch">لديك حساب بالفعل؟ <button type="button" data-open="login">تسجيل الدخول</button></p>
+      <p class="form-message" id="formMessage" role="status"></p>
+      <p class="security-note">🔒 بياناتك تُستخدم لإنشاء حسابك على المنصة فقط.</p>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
